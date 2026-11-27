@@ -8,16 +8,19 @@
 <style>
   html, body { margin: 0; height: 100%; background: #f4f4f4; font-family: sans-serif; }
   model-viewer { width: 100%; height: 100%; }
-  .note { position: absolute; left: 12px; top: 12px; background: rgba(255,255,255,.9);
+  .logo { position: absolute; left: 12px; top: 12px; height: 34px; border-radius: 8px;
+          overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+  .logo img { display: block; height: 100%; width: auto; }
+  .note { position: absolute; left: 12px; top: 58px; background: rgba(255,255,255,.9);
           padding: 8px 12px; border-radius: 8px; font-size: 14px; max-width: 70%; }
-  #toggle-cotas { position: absolute; right: 12px; top: 12px; padding: 10px 16px;
+  #toggle-cotas { position: absolute; right: 12px; bottom: 76px; padding: 10px 16px;
           border: none; border-radius: 24px; background: #1a1a1a; color: #fff;
           font-size: 15px; font-weight: 600; cursor: pointer;
           box-shadow: 0 2px 8px rgba(0,0,0,.3); }
   #toggle-cotas[disabled] { opacity: .5; cursor: default; }
-  .hint { position: absolute; left: 12px; right: 12px; bottom: 76px; background: rgba(255,255,255,.9);
+  .hint { position: absolute; left: 12px; right: 140px; bottom: 76px; background: rgba(255,255,255,.9);
           padding: 8px 12px; border-radius: 8px; font-size: 12px; }
-  .scale { position: absolute; right: 12px; top: 60px; display: flex; gap: 6px; }
+  .scale { position: absolute; right: 12px; bottom: 128px; display: flex; gap: 6px; }
   .scale button { padding: 8px 12px; border: none; border-radius: 20px;
           background: rgba(255,255,255,.9); font-size: 14px; font-weight: 600;
           cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
@@ -35,6 +38,7 @@
   ar ar-modes="webxr scene-viewer quick-look"
   camera-controls auto-rotate camera-orbit="0deg 75deg 105%"
   shadow-intensity="1.5" shadow-softness="0.5" exposure="0.9" alt="Precision Ring con dimensiones">
+  <div class="logo"><img src="danfari-logo.png" alt="Danfari Engineering & Design"></div>
   <div class="note">Precision Ring — Ø 80 mm exterior · Ø 74 mm interior · espesor 3 mm</div>
   <button id="toggle-cotas" disabled>Cotas: sí</button>
   <div class="hint">En AR, 1× es el tamaño real (80 mm). Si abre Scene Viewer, quita o pon las cotas antes de entrar.</div>
